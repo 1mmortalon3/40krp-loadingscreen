@@ -77,15 +77,15 @@
     text('tip-counter', pad(index + 1) + ' / ' + pad(tips.length));
   }
 
-  text('brand-first', config.brandFirst || 'INVICTUS');
-  text('brand-second', config.brandSecond || 'SANCTORUM');
-  text('footer-name', (config.brandFirst || 'INVICTUS') + ' ' + (config.brandSecond || 'SANCTORUM'));
-  text('server-name', config.serverName || 'Invictus Sanctorum');
+  text('brand-first', config.brandFirst || 'BANISHED');
+  text('brand-second', config.brandSecond || 'NETWORKS');
+  text('footer-name', (config.brandFirst || 'BANISHED') + ' ' + (config.brandSecond || 'NETWORKS'));
+  text('server-name', config.serverName || 'Banished Networks');
   text('realm-label', config.realmLabel || 'WARHAMMER 40,000');
   text('gamemode-name', config.defaultGamemode || 'Warhammer 40,000 RP');
   text('hero-kicker', config.kicker || 'IN THE NAME OF THE EMPEROR');
   text('motto', config.motto || 'The Emperor protects.');
-  document.title = (config.brandFirst || 'INVICTUS') + ' ' + (config.brandSecond || 'SANCTORUM') + ' | Warhammer 40,000 Roleplay';
+  document.title = (config.brandFirst || 'BANISHED') + ' ' + (config.brandSecond || 'NETWORKS') + ' | Warhammer 40,000 Roleplay';
   var queryMap = param('map') || param('Map');
   if (queryMap && queryMap !== '%m') text('map-name', queryMap);
   setTip(0);
@@ -169,7 +169,7 @@
     var step = 0;
     var files = ['materials/invictus/insignia.vmt', 'models/players/guardsman.mdl', 'sound/ambient/vox_static.wav'];
     demoRunning = true;
-    window.GameDetails(config.serverName || 'Invictus Sanctorum', '', 'gm_construct', 0, '', 'Warhammer 40,000 RP');
+    window.GameDetails(config.serverName || 'Banished Networks', '', 'gm_construct', 0, '', 'Warhammer 40,000 RP');
     text('connection-label', 'PREVIEW');
     window.SetFilesTotal(120);
     window.SetFilesNeeded(120);

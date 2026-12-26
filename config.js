@@ -1,8 +1,8 @@
 /* Change these values to customise the loading screen. Keep your WebM in assets/. */
 window.INVICTUS_CONFIG = {
-  brandFirst: 'INVICTUS',
-  brandSecond: 'SANCTORUM',
-  serverName: 'Invictus Sanctorum',
+  brandFirst: 'BANISHED',
+  brandSecond: 'NETWORKS',
+  serverName: 'Banished Networks',
   realmLabel: 'WARHAMMER 40,000',
   defaultGamemode: 'Warhammer 40,000 RP',
   kicker: 'IN THE NAME OF THE EMPEROR',
